@@ -27,7 +27,7 @@ type Engineer struct {
 var Rahul = Engineer{
 	Name:      "Rahul Kumar",
 	Role:      "Backend & Cloud-Native Systems Engineer",
-	CoreStack: []string{"Go", "Redis", "Docker", "Kubernetes", "C++", "Linux"},
+	CoreStack: []string{"Go", "Redis", "Docker", "Kubernetes", "Linux"},
 	Focus: []string{
 		"High-concurrency Go services & worker pools",
 		"Distributed locks, rate limiting & idempotency with Redis Lua",
