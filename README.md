@@ -1,16 +1,7 @@
 <div align="center">
 
 <!-- Animated typing header -->
-<a href="https://myportfolio-lime-three-43.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Rahul+Kumar+%F0%9F%91%8B;Software+Engineer+%7C+Full-Stack+Dev;I+build+SaaS+products+%26+3D+worlds;Understanding+software+beneath+the+surface" alt="Typing intro" />
-</a>
-
-<br/>
-
-<!-- Portfolio banner button -->
-<a href="https://myportfolio-lime-three-43.vercel.app">
-  <img src="https://img.shields.io/badge/🏝️_Visit_My_3D_Island_Portfolio-0b1630?style=for-the-badge&logo=vercel&logoColor=7dd3fc&labelColor=0b1630&color=38bdf8" alt="Portfolio" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Rahul+Kumar+%F0%9F%91%8B;Backend+%26+Systems+Engineer+(Go);Distributed+Systems+%7C+Redis+%7C+Kubernetes;Building+Resilient+Cloud-Native+Infrastructure" alt="Typing intro" />
 
 <br/><br/>
 
@@ -22,22 +13,34 @@
 
 ## 🧑‍💻 About Me
 
-```js
-const rahul = {
-  role: 'Software Engineer',
-  focus: ['Full-Stack Development', 'SaaS Products', '3D Web Experiences'],
-  philosophy: 'Engineering is understanding, designing and building — not just prompting.',
-  loves: 'Complexity — that is where the most interesting problems live',
-  currentlyBuilding: 'A 3D floating-island portfolio world 🏝️',
-  usesAI: 'as a tool to amplify thinking, not replace it',
+```go
+package main
+
+type Engineer struct {
+	Name      string
+	Role      string
+	CoreStack []string
+	Focus     []string
+	Principle string
+}
+
+var Rahul = Engineer{
+	Name:      "Rahul Kumar",
+	Role:      "Backend & Cloud-Native Systems Engineer",
+	CoreStack: []string{"Go", "Redis", "Docker", "Kubernetes", "C++", "Linux"},
+	Focus: []string{
+		"High-concurrency Go services & worker pools",
+		"Distributed locks, rate limiting & idempotency with Redis Lua",
+		"Zero-trust API security, observability & container orchestration",
+	},
+	Principle: "Build reliable, observable, race-free systems from first principles.",
 }
 ```
 
-- 🔭 I love understanding **how software works beneath the surface**
-- 🚀 Building **production-ready SaaS products** end to end
-- ⚡ Obsessed with **performance optimization** and systems thinking
-- 🌌 Crafting **3D web worlds** with Three.js & React Three Fiber
-- 🏝️ Check my island: **[myportfolio-lime-three-43.vercel.app](https://myportfolio-lime-three-43.vercel.app)**
+- ⚙️ Designing **production Go backends** with clean `cmd/` & `internal/` architecture, bounded concurrency, and graceful shutdown
+- 🔐 Implementing **distributed coordination & security primitives** — atomic Redis Lua scripts, idempotency locks, HMAC-SHA256 signing, and circuit breakers
+- ☸️ Shipping **cloud-native infrastructure** — multi-stage distroless containers, Kubernetes (`HPA`, `PDB`, `NetworkPolicy`), Prometheus metrics, and automated CI/CD
+- 🌱 Exploring **CNCF / LFX Mentorship** open-source ecosystems in distributed systems, networking, and security
 
 ---
 
@@ -45,50 +48,50 @@ const rahul = {
 
 ### Languages
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
 </p>
 
-### Frontend
+### Backend, Distributed Systems & Data
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebRTC_Signaling-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
 </p>
 
-### Backend
+### Cloud-Native, Containers & DevOps
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-</p>
-
-### Tools & Platforms
-<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" />
 </p>
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 Flagship Engineering Projects
 
-| Project | What it is | Tech |
-|---------|-----------|------|
-| 🏝️ [**3D Island Portfolio**](https://github.com/CodeRAHULx/myportfolio) | A floating island night-world portfolio — haunted huts, a guide bird, living sky | React, Three.js, R3F |
-| 🗺️ [**Tours Site**](https://github.com/CodeRAHULx/tours-site) | Tour booking backend with auth & payments | Node.js, Express, MongoDB |
-| 🔗 [**URL Shortner**](https://github.com/CodeRAHULx/url-shortner) | Fast link shortening service | TypeScript |
-| 💬 [**Chatapp**](https://github.com/CodeRAHULx/Chatapp) | Real-time chat application | TypeScript |
-| 🔍 [**Searchable**](https://github.com/CodeRAHULx/Searchable) | Search tool experiment | JavaScript |
-| 🌐 [**Webai**](https://github.com/CodeRAHULx/Webai) | AI on the web | TypeScript |
+### 1. [AegisPay](https://github.com/CodeRAHULx/Razorpayhackthon) — Cloud-Native Payment Security, Idempotency & Fraud-Guard Gateway
+> Layered Go payment security gateway built with atomic Redis Lua primitives, bounded concurrency, and full Kubernetes/AWS deployment specs.
+
+- **6-Layer Security Pipeline:** API key & constant-time HMAC-SHA256 replay-window auth, atomic Redis Lua sliding-window rate limiting, distributed `SET NX` idempotency locks with SHA-256 payload digest checks (`409` on conflict, `X-Idempotency-Replay` on retry), Luhn + HMAC PAN tokenization, and Redis velocity fraud scoring.
+- **Resilient Async Webhooks:** Bounded Go goroutine worker pool with per-host **Circuit Breaker** (`closed` / `open` / `half_open`), exponential backoff with jitter, Redis Streams audit trail, and Dead Letter Queue (DLQ).
+- **Production Operations:** Prometheus `/metrics`, `/healthz` & `/readyz` probes, embedded Swagger/OpenAPI docs (`/docs`), multi-stage distroless `Dockerfile`, Kubernetes manifests (`Deployment`, `HPA`, `PDB`, `NetworkPolicy`), AWS EC2/App Runner guides, and GitHub Actions CI (`-race` + benchmarks).
+
+---
+
+### 2. [SecretProctor (SecureMeet)](https://github.com/CodeRAHULx/secretproctor) — Distributed Proctoring, Signaling & Host Telemetry Engine
+> High-integrity meeting and proctoring backend re-architected in modular Go (`cmd/`, `internal/`) with Redis distributed coordination and a native C++ host detector.
+
+- **Node.js → Go Production Migration:** Rebuilt the legacy Node.js/Python backend into clean Go packages (`app`, `config`, `httpapi`, `middleware`, `service`, `storage`, `validation`) with `signal.NotifyContext` graceful shutdown and zero-leak background goroutines.
+- **Distributed Coordination & Real-Time Streaming:** Multi-instance room state via Redis distributed locks (`SET NX` + Lua atomic unlock) and Pub/Sub event fanout, plus long-lived SSE signaling & telemetry streams with `http.ResponseController` write-deadline management.
+- **Hardened API & Native Integration:** Panic recovery, security headers, `log/slog` structured JSON request logging with `X-Request-ID`, sliding-window rate limiting, `/api/health` & `/api/ready` probes, C++ display-affinity/process telemetry ingestion, distroless multi-stage Docker build, and automated CI.
 
 ---
 
@@ -109,20 +112,9 @@ const rahul = {
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CodeRAHULx&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
-  <a href="https://myportfolio-lime-three-43.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
   <a href="https://github.com/CodeRAHULx">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
